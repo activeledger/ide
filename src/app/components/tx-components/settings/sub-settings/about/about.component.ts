@@ -105,7 +105,7 @@ export class AboutComponent implements OnInit, OnDestroy {
    */
   public openDownloadPage(): void {
     this.electron.openInBrowser(
-      "https://developers.activeledger.io/developer/download"
+      "https://github.com/activeledger/ide/releases"
     );
   }
   // #endregion

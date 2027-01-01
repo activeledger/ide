@@ -54,7 +54,8 @@ export class ApiService {
    * @memberof ApiService
    */
   private axiosInstance = axios.create({
-    baseURL: "https://developers.activeledger.io/api",
+    // The developer service is no longer available. ".invalid" never resolves.
+    baseURL: "https://developer-service.invalid/api",
     timeout: 10000,
   });
   // #endregion
