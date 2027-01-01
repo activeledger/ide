@@ -92,7 +92,7 @@ export class QuickBarComponent implements OnInit {
 
   public openHelp(): void {
     this.electronService.shell.openExternal(
-      "https://developers.activeledger.io/articles/harmony-user-guide/introduction"
+      "https://activeledger.github.io/activeledger/"
     );
   }
 

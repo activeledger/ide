@@ -128,7 +128,7 @@ export class AccountComponent implements OnInit {
    * @memberof AccountComponent
    */
   public manage(): void {
-    this.electron.openInBrowser("https://developers.activeledger.io/");
+    this.electron.openInBrowser("https://agilitysciences.com/activeledger");
   }
   // #endregion
 
